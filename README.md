@@ -6,13 +6,11 @@
 
 **[⬇ Скачать готовое приложение / Download ready-to-run app (~100 MB)](https://github.com/MeewBie/Circlegram/releases/download/v1.1.0/Circlegram-1.1.0-windows-x64-portable-details-ui5.zip)**
 
-> **До публикации / Before publication:** постоянная кнопка выше заработает после публикации `v1.1.0`. Пока владелец может **[скачать приложение из черновика / download the app from the draft](https://github.com/MeewBie/Circlegram/releases/download/untagged-92ad0e34f691b8d9de65/Circlegram-1.1.0-windows-x64-portable-details-ui5.zip)**, войдя в GitHub. The permanent button above becomes available when `v1.1.0` is published; the draft download requires the owner's GitHub session.
-
 **Скачайте только / Download only:** `Circlegram-1.1.0-windows-x64-portable-details-ui5.zip` (**~100 MB**).
 
-**RU:** Это готовое приложение. Распакуйте весь архив и запустите `Circlegram.exe`. Отдельно скачивать GIF, инструкцию или исходники не нужно. **Code → Download ZIP — не приложение**, а содержимое репозитория. Пока выпуск находится в черновике, загрузки видны только владельцу.
+**RU:** Это готовое приложение. Распакуйте весь архив и запустите `Circlegram.exe`. Отдельно скачивать GIF, инструкцию или исходники не нужно. **Code → Download ZIP — не приложение**, а содержимое репозитория.
 
-**EN:** This is the ready-to-run app. Extract the entire archive and run `Circlegram.exe`. You do not need to download GIFs, instructions or source code separately. **Code → Download ZIP is not the app**; it downloads repository files. While the release is a draft, downloads are visible only to the owner.
+**EN:** This is the ready-to-run app. Extract the entire archive and run `Circlegram.exe`. You do not need to download GIFs, instructions or source code separately. **Code → Download ZIP is not the app**; it downloads repository files.
 
 ---
 
