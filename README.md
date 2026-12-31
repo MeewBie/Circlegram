@@ -1,5 +1,17 @@
 # Circlegram 1.1.0 — details-ui5
 
+## ⬇ Скачать приложение / Download app
+
+**[Открыть загрузки приложения / Open app downloads](https://github.com/MeewBie/Circlegram/releases)**
+
+**Скачайте только / Download only:** `Circlegram-1.1.0-windows-x64-portable-details-ui5.zip` (**~100 MB**).
+
+**RU:** Это готовое приложение. Распакуйте весь архив и запустите `Circlegram.exe`. Отдельно скачивать GIF, инструкцию или исходники не нужно. **Code → Download ZIP — не приложение**, а содержимое репозитория. Пока выпуск находится в черновике, загрузки видны только владельцу.
+
+**EN:** This is the ready-to-run app. Extract the entire archive and run `Circlegram.exe`. You do not need to download GIFs, instructions or source code separately. **Code → Download ZIP is not the app**; it downloads repository files. While the release is a draft, downloads are visible only to the owner.
+
+---
+
 [English](#english) · [Русский](#русский)
 
 ## English
